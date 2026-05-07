@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amikom Esports - Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #512da8;
+            --secondary-color: #ff9800;
+            --dark-bg: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hover-scale {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .hover-scale:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+            z-index: 1;
+        }
+
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+
+        .bg-primary {
+            background-color: var(--primary-color) !important;
+        }
+
+        .text-primary {
+            color: var(--primary-color) !important;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .btn-primary:hover {
+            background-color: #311b92;
+            border-color: #311b92;
+        }
+
+        .btn-warning {
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+        }
+
+        .btn-warning:hover {
+            background-color: #e65100;
+            color: white;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(81, 45, 168, 0.85)), url('https://placehold.co/1920x1080/1a1a1a/1a1a1a?text=%20') no-repeat center center;
+            background-size: cover;
+            color: #ffffff;
+            padding: 160px 0 120px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        .hero h1 {
+            font-weight: 800;
+            font-size: 3.5rem;
+            text-transform: uppercase;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        footer {
+            background-color: var(--dark-bg);
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase d-flex align-items-center" href="#">
+                <img src="logo_amikomesports.png" alt="Logo" height="30" class="me-2">
+                <span style="color: var(--secondary-color);">Amikom</span> Esports
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Paket</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="hero" class="hero text-center">
+        <div class="container fade-in-up">
+            <img src="logo_amikomesports.png" alt="Amikom Esports Logo" class="mb-4" style="max-height: 150px;">
+            <h1>Selamat Datang di Amikom Esports</h1>
+            <p class="lead mb-4 fw-light">Wadah bagi talenta gaming terbaik. Tingkatkan skill, bentuk tim solid, dan
+                raih prestasimu di kancah nasional maupun internasional!</p>
+            <a href="#services" class="btn btn-warning btn-lg px-4 me-md-2 fw-bold hover-scale">Pelajari Lebih
+                Lanjut</a>
+            <a href="#pricing" class="btn btn-outline-light btn-lg px-4 hover-scale">Lihat Paket</a>
+        </div>
+    </section>
+    <section id="services" class="container text-center">
+        <h2 class="mb-5 fw-bold text-primary fade-in-up">Layanan Unggulan Kami</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm hover-scale fade-in-up delay-1 border-0">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=400&h=250&auto=format&fit=crop"
+                        class="card-img-top" alt="Pelatihan Pro">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Pelatihan Profesional</h4>
+                        <p class="card-text text-muted">Dibimbing langsung oleh coach berpengalaman di scene
+                            kompetitif.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm hover-scale fade-in-up delay-2 border-0">
+                    <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?q=80&w=400&h=250&auto=format&fit=crop"
+                        class="card-img-top" alt="Fasilitas VIP">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Fasilitas High-End</h4>
+                        <p class="card-text text-muted">Akses ke PC spesifikasi gaming, gaming gear premium, dan koneksi
+                            internet fiber optik super cepat tanpa lag.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm hover-scale fade-in-up delay-3 border-0">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=400&h=250&auto=format&fit=crop"
+                        class="card-img-top" alt="Turnamen">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Liga Internal & Turnamen</h4>
+                        <p class="card-text text-muted">Ikuti liga internal rutin dan persiapkan timmu untuk mewakili
+                            kampus di turnamen eksternal bergengsi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="testimonials" class="bg-light">
+        <div class="container text-center">
+            <h2 class="mb-5 fw-bold text-primary fade-in-up">Testimoni Anggota</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card p-4 shadow-sm hover-scale fade-in-up delay-1 border-0">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://placehold.co/80x80/512da8/FFF?text=R" class="rounded-circle me-3"
+                                alt="User 1">
+                            <div class="text-start">
+                                <h5 class="mb-0 fw-bold">Reza "Alien"</h5>
+                                <small class="text-muted">Pro Player MLBB</small>
+                            </div>
+                        </div>
+                        <p class="card-text text-start fst-italic">"Amikom Esports memberikan fasilitas yang sangat
+                            mendukung perkembangan karir pro scene saya sejak masa kuliah."</p>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card p-4 shadow-sm hover-scale fade-in-up delay-2 border-0">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://placehold.co/80x80/ff9800/FFF?text=A" class="rounded-circle me-3"
+                                alt="User 2">
+                            <div class="text-start">
+                                <h5 class="mb-0 fw-bold">Alya "IGL"</h5>
+                                <small class="text-muted">Pro Player Valorant</small>
+                            </div>
+                        </div>
+                        <p class="card-text text-start fst-italic">"Sistem pelatihannya sangat terstruktur. Sangat
+                            direkomendasikan untuk mahasiswa yang ingin serius berkarir di industri esports."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="pricing" class="container mt-2 mb-5">
+        <div class="pricing-header p-3 pb-md-4 mx-auto text-center fade-in-up">
+            <h2 class="fw-bold text-primary">Pricing Plan</h2>
+            <p class="fs-5 text-muted">Pilih paket keanggotaan yang paling sesuai dengan kebutuhan gaming kamu.</p>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm hover-scale fade-in-up delay-1 border-0">
+                    <div class="card-header py-3 bg-light border-bottom-0">
+                        <h4 class="my-0 fw-normal">Rookie</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">Rp 50rb<small class="text-muted fw-light">/bln</small>
+                        </h1>
+                        <ul class="list-unstyled mt-3 mb-4 text-start ms-4">
+                            <li><i class="bi bi-check2 text-success me-2"></i>Akses Gaming Room Reguler</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Koneksi Internet 50 Mbps</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Akses Discord Komunitas</li>
+                            <li class="text-muted"><del>Sesi Coaching Eksklusif</del></li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-outline-primary">Daftar Gratis
+                            (Trial)</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow hover-scale fade-in-up delay-2 border-primary position-relative">
+                    <span
+                        class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-warning text-dark px-3 py-2 shadow-sm">Paling
+                        Diminati</span>
+                    <div class="card-header py-3 text-bg-primary border-primary">
+                        <h4 class="my-0 fw-bold">Pro Player</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">Rp 150rb<small
+                                class="text-muted fw-light">/bln</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 text-start ms-4">
+                            <li><i class="bi bi-check2 text-success me-2"></i>Akses VIP Gaming Room</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Koneksi Internet 1 Gbps</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>2x Sesi Coaching / Bulan</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Prioritas Turnamen Internal</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary">Pilih Paket Pro</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 shadow-sm hover-scale fade-in-up delay-3 border-dark">
+                    <div class="card-header py-3 text-bg-dark border-dark">
+                        <h4 class="my-0 fw-normal">Elite Squad</h4>
+                    </div>
+                    <div class="card-body">
+                        <h1 class="card-title pricing-card-title">Rp 300rb<small
+                                class="text-muted fw-light">/bln</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 text-start ms-4">
+                            <li><i class="bi bi-check2 text-success me-2"></i>Dedicated PC di Boot Camp</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Internet Prioritas Tanpa Batas</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Personal Coach (Bebas Atur Waktu)</li>
+                            <li><i class="bi bi-check2 text-success me-2"></i>Jersey & Merchandise Eksklusif</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-dark">Hubungi Admin</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="pt-5 pb-4 mt-5 text-white">
+        <div class="container fade-in-up">
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3"><span style="color: var(--secondary-color);">Amikom</span> Esports</h5>
+                    <p class="text-white-50 small pe-4">Pusat pengembangan bakat mahasiswa di bidang olahraga elektronik
+                        (esports) dengan fasilitas bertaraf internasional untuk menciptakan juara masa depan.</p>
+                </div>
+                <div class="col-6 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Tautan</h5>
+                    <ul class="list-unstyled text-small">
+                        <li class="mb-2"><a class="text-white-50 text-decoration-none hover-scale d-inline-block"
+                                href="#hero">Beranda</a></li>
+                        <li class="mb-2"><a class="text-white-50 text-decoration-none hover-scale d-inline-block"
+                                href="#services">Layanan</a></li>
+                        <li class="mb-2"><a class="text-white-50 text-decoration-none hover-scale d-inline-block"
+                                href="#testimonials">Testimoni</a></li>
+                        <li class="mb-2"><a class="text-white-50 text-decoration-none hover-scale d-inline-block"
+                                href="#pricing">Paket Harga</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Kontak & Sosial Media</h5>
+                    <ul class="list-unstyled text-small text-white-50">
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> Jl. Ring Road Utara, Condongcatur, Sleman,
+                            Yogyakarta</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2"></i> esports@amikom.ac.id</li>
+                        <li class="mb-2"><i class="bi bi-telephone me-2"></i> (0274) 123456</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary mt-2 mb-4">
+            <div class="text-center text-white-50 small">
+                <p class="mb-0">&copy; 2026 Amikom Esports. Didesain untuk Praktikum Pemrograman Web.</p>
+                <p class="mb-0">NIM: 24.83.1147</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
