@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Website Sekolah Tugas 06</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .content-box {
+            padding: 15px;
+            text-align: left;
+        }
+
+        .title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            background-color: #5B9BD5;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+
+        .btn:hover {
+            background-color: #41719c;
+        }
+
+        #slider-container {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body onload="sapaPengunjung()">
+
+    <table width="900" align="center" border="0" cellpadding="0" cellspacing="10" bgcolor="#ffffff"
+        style="box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#5B9BD5">
+                    <tr>
+                        <td bgcolor="#BF8F00" height="30" align="center">
+                            <table width="95%" border="0">
+                                <tr>
+                                    <td align="left">
+                                        <font size="2" color="#ffffff"><b>Email:</b> info@smamaju.sch.id | <b>Telp:</b>
+                                            (021) 1234567</font>
+                                    </td>
+                                    <td align="right">
+                                        <font size="2" color="#ffffff"></font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#5B9BD5">
+                    <tr>
+                        <td bgcolor="#5B9BD5" height="40" align="center">
+                            <font size="3" color="#ffffff">
+                                <b>
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">Beranda</a> |
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">Profil
+                                        Sekolah</a> |
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">Akademik</a>
+                                    |
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">Kesiswaan</a>
+                                    |
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">PPDB 2026</a>
+                                    |
+                                    <a href="#" style="color:white; text-decoration:none; margin: 0 15px;">Kontak</a>
+                                </b>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#5B9BD5">
+                    <tr>
+                        <td id="slider_bg" bgcolor="#ED7D31" height="250" align="center"
+                            style="transition: background-color 1s ease;">
+                            <div id="slider-container">
+                                <h1 id="tempatSapaan" style="margin: 0; font-size: 28px;">Selamat Datang di SMA Maju
+                                    Bersama</h1>
+                                <p id="slider_desc" style="font-size: 16px;">Membentuk Generasi Cerdas, Berkarakter, dan
+                                    Berwawasan Global</p>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td width="65%" valign="top">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <table width="100%" border="0" cellpadding="0" cellspacing="1"
+                                            bgcolor="#5B9BD5">
+                                            <tr>
+                                                <td bgcolor="#FFD966" height="160" valign="top">
+                                                    <div class="content-box">
+                                                        <div class="title">Sambutan Kepala Sekolah</div>
+                                                        <div class="text">
+                                                            Puji syukur kita panjatkan ke hadirat Tuhan Yang Maha Esa.
+                                                            Selamat datang di website resmi SMA Maju Bersama. Kami
+                                                            berkomitmen untuk memberikan pendidikan terbaik bagi
+                                                            putra-putri bangsa dengan mengedepankan nilai-nilai moral
+                                                            dan kemajuan teknologi.
+                                                            <br><br>
+                                                            <button class="btn"
+                                                                onclick="window.alert('Terima kasih telah mengunjungi website kami. Selalu pantau informasi terbaru!')">Selengkapnya</button>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="10"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table width="100%" border="0" cellpadding="0" cellspacing="1"
+                                            bgcolor="#5B9BD5">
+                                            <tr>
+                                                <td bgcolor="#FFD966" height="160" valign="top">
+                                                    <div class="content-box">
+                                                        <div class="title">Berita Terkini</div>
+                                                        <div class="text">
+                                                            <ul style="margin-top:0;">
+                                                                <li><b>10 Mei 2026:</b> Pengumuman Kelulusan Siswa Kelas
+                                                                    XII.</li>
+                                                                <li><b>15 April 2026:</b> SMA Maju Bersama meraih Juara
+                                                                    1 Olimpiade Sains tingkat Provinsi.</li>
+                                                                <li><b>02 April 2026:</b> Pelaksanaan Ujian Sekolah
+                                                                    Berbasis Komputer (USBK) berjalan lancar.</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="10"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table width="100%" border="0" cellpadding="0" cellspacing="1"
+                                            bgcolor="#5B9BD5">
+                                            <tr>
+                                                <td bgcolor="#FFD966" height="160" valign="top">
+                                                    <div class="content-box">
+                                                        <div class="title">Pengumuman</div>
+                                                        <div class="text">
+                                                            <input type="button" class="btn"
+                                                                value="Buat Daftar Pengumuman" onclick="buatDaftar()">
+                                                            <br><br>
+                                                            <div id="tempatDaftar"
+                                                                style="background-color: white; padding: 10px; border-radius: 5px;">
+                                                                Daftar belum dibuat. Klik tombol di atas!</div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                        <td width="10"></td>
+
+                        <td width="35%" valign="top">
+                            <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <table width="100%" border="0" cellpadding="0" cellspacing="1"
+                                            bgcolor="#5B9BD5">
+                                            <tr>
+                                                <td bgcolor="#A9D08E" height="245" valign="top">
+                                                    <div class="content-box">
+                                                        <div class="title">Info Pendaftaran</div>
+                                                        <div class="text">
+                                                            <p>Penerimaan Peserta Didik Baru (PPDB) Tahun Ajaran
+                                                                2026/2027 telah dibuka!</p>
+                                                            <p>Jalur Prestasi: 1 - 15 Mei 2026<br>
+                                                                Jalur Zonasi: 20 - 30 Mei 2026</p>
+                                                            <button class="btn"
+                                                                style="width: 100%; background-color: #C55A11;"
+                                                                onclick="window.alert('Mengarahkan ke halaman formulir pendaftaran PPDB...')">Daftar
+                                                                Sekarang</button>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="10"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table width="100%" border="0" cellpadding="0" cellspacing="1"
+                                            bgcolor="#5B9BD5">
+                                            <tr>
+                                                <td bgcolor="#A9D08E" height="245" valign="top">
+                                                    <div class="content-box">
+                                                        <div class="title">Cek Ganjil / Genap</div>
+                                                        <div class="text">
+                                                            <div
+                                                                style="background-color: white; padding: 10px; border-radius: 5px;">
+                                                                <form name="formAngka">
+                                                                    <span style="font-size: 13px;">Masukkan
+                                                                        Angka:</span> <br>
+                                                                    <input type="text" name="inputAngka"
+                                                                        style="width: 90%; margin-bottom: 10px; padding: 5px;"><br>
+                                                                    <input type="button" class="btn"
+                                                                        style="background-color: #C55A11; width: 100%;"
+                                                                        value="Cek Sekarang" onclick="prosesData()">
+                                                                </form>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#5B9BD5">
+                    <tr>
+                        <td bgcolor="#C55A11" height="100" align="center" valign="middle">
+                            <font size="3" color="#ffffff">
+                                <b>SMA Maju Bersama</b><br>
+                                Jl. Pendidikan No. 123, Kota Cerdas, Provinsi Impian 45678<br>
+                                Telp: (021) 1234567 | Email: info@smamaju.sch.id
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <table width="100%" border="0" cellpadding="0" cellspacing="1" bgcolor="#5B9BD5">
+                    <tr>
+                        <td bgcolor="#833C0C" height="30" align="center">
+                            <font size="2" color="#ffffff">&copy; 2026 SMA Maju Bersama. All Rights Reserved.</font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <script>
+        function sapaPengunjung() {
+            var nama = prompt("Halo! Siapa nama Anda?");
+            if (nama != null && nama != "") {
+                var isSiswa = confirm("Apakah Anda siswa di sekolah ini?");
+                if (isSiswa == true) {
+                    window.alert("Halo Siswa " + nama + ", selamat belajar!");
+                    document.getElementById("tempatSapaan").innerHTML = "Selamat Datang, Siswa " + nama + "!";
+                } else {
+                    window.alert("Halo " + nama + ", terima kasih sudah berkunjung!");
+                    document.getElementById("tempatSapaan").innerHTML = "Selamat Datang, Tamu " + nama + "!";
+                }
+            } else {
+                window.alert("Halo pengunjung!");
+            }
+        }
+
+        function cekGanjilGenap(nilai) {
+            if (nilai % 2 == 0) {
+                window.alert("Angka " + nilai + " adalah bilangan GENAP.");
+            } else {
+                window.alert("Angka " + nilai + " adalah bilangan GANJIL.");
+            }
+        }
+
+        function prosesData() {
+            var dataAngka = document.formAngka.inputAngka.value;
+            if (dataAngka == "") {
+                window.alert("Input tidak boleh kosong!");
+            } else {
+                cekGanjilGenap(dataAngka);
+            }
+        }
+
+        function buatDaftar() {
+            var jumlah = prompt("Berapa banyak baris pengumuman yang ingin dibuat?");
+            var teksHasil = "";
+
+            if (jumlah > 0) {
+                for (var i = 1; i <= jumlah; i = i + 1) {
+                    teksHasil = teksHasil + "Ini adalah pengumuman penting nomor " + i + "<br>";
+                }
+                document.getElementById("tempatDaftar").innerHTML = teksHasil;
+            } else if (jumlah !== null && jumlah !== "") {
+                window.alert("Jumlah harus berupa angka lebih dari 0!");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
